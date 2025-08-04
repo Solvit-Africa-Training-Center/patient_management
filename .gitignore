@@ -1,0 +1,9 @@
+/myenv/
+/myemv/
+
+/venv/
+db.*
+.placeholder
+env_example.txt
+config.bat
+node_modules
